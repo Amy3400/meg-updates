@@ -1,10 +1,10 @@
 {
-  "versionCode": 60,
-  "versionName": "0.5.44",
-  "releasePageUrl": "https://github.com/Amy3400/meg-updates/releases/tag/v0.5.44",
-  "apkUrl": "https://github.com/Amy3400/meg-updates/releases/download/v0.5.44/MEG-v0.5.44.apk",
-  "apkSha256": "1f84eb9b9416dd5b887117257ea381ef770ad4df462c36b6d630eb41a7b69022",
-  "notes": "MEG 0.5.44 – freiwillige gemeinsame Testausgabe (Build 60).\n\nDiese Testausgabe ist keine abgeschlossene stabile Gesamtversion. Die vollständige automatisierte Regression einschließlich Android-Kalender, Datenspeicherung, UI, Core und Relay sowie 386 Android-Unit-Tests und Produktionssignaturvergleich war erfolgreich.\n\nNeuerungen: Kalenderwochen in App und Widget, dynamische Monatszeilen, Geburtstagsdetails, neue Zeitmodi und Kalenderbearbeitung, aufgeräumte Übersicht, MEG Brief und Tagesgedanken, lokale Suchfilter, Buddy-Zugang im Einkauf, private Spartöpfe mit Fortschritt und Sparplan, zusätzliche lokale Planungshinweise.\n\nGemeinsame Spartöpfe und Mehrpersonenhaushalt bleiben unvollständig; bestehende Familienkopplung nicht neu einrichten. Neue Bridge- und Kalenderpfade sind nicht vollständig auf realen Geräten abgenommen. Keine automatische kostenpflichtige KI-Nutzung.\n\nVor Installation Daten sichern; vorhandene MEG-App nicht deinstallieren. Android-Installation freiwillig bestätigen. Bei Play-Protect-Warnung, Signaturkonflikt oder unerwartetem Datenverlust abbrechen. Testet Kalender, Widgets, Einkauf, Familienfreigaben, Benachrichtigungen, Buddy und Spartöpfe zunächst mit künstlichen Testeinträgen. Keine Pflichtinstallation und keine automatische Installation.",
-  "publishedAt": "2026-12-05T21:14:23.514Z",
+  "versionCode": 61,
+  "versionName": "0.5.45",
+  "releasePageUrl": "https://github.com/Amy3400/meg-updates/releases/tag/v0.5.45",
+  "apkUrl": "https://github.com/Amy3400/meg-updates/releases/download/v0.5.45/MEG-v0.5.45.apk",
+  "apkSha256": "6ef4d6ebb8c282a675b2afcd6112752475e518a35f09e249d302976a4e8dbe26",
+  "notes": "MEG 0.5.45 · Freiwillige gemeinsame Testausgabe (Build 61)\n\nDiese Testausgabe ist keine abgeschlossene stabile Gesamtversion. Kalenderwochen sitzen jetzt im Montagsfeld der Monatsansicht und des Monatswidgets. Die Monatskopfzeile bündelt Navigation und Terminerfassung. Buddy ist im Kalender über die Kopfzeile erreichbar und lässt das Raster frei. Das Widget berechnet die sichtbaren Zeilen anhand seiner Größe und zeigt weitere Einträge als +N. MEG Brief bleibt auch bei großer Schrift bedienbar. App und Widget teilen die Tagesvorschau mit Akkordeon. In der Widget-Vorschau lässt sich zwischen Tagen wischen. Geburtstage aus Android-Kontakten lassen sich aus der Vorschau im nativen Kontakteditor öffnen. Die lokale Suche kombiniert Eintragstyp, Kategorie, Freigabe und Aufgabenstatus.\n\nBitte Kalender, Widget, Freigaben, Android-Kontakte und Datenerhalt auf beiden Geräten mit künstlichen Einträgen prüfen. Mehrpersonenhaushalt, gemeinsame Spartöpfe, vollständige Android-Seriensynchronisierung und Bridge-Direktaufträge bleiben teilweise offen. Die Geräteabnahme steht aus.\n\nVor der Installation ein verschlüsseltes Backup anlegen und MEG als Update installieren. Die vorhandene App und ihre Daten behalten. Bei einer Play-Protect-Warnung, einem Signaturkonflikt oder unerwartetem Datenverlust abbrechen. Die Installation bleibt freiwillig.",
+  "publishedAt": "2026-12-06T08:13:31.266Z",
   "mandatory": false
 }
